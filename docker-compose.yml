@@ -1,0 +1,14 @@
+version: "3.8"
+
+services:
+  provenance-api:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - provenance_data:/data
+    environment:
+      - PROVENANCE_DATA_DIR=/data
+
+volumes:
+  provenance_data:

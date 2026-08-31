@@ -1,0 +1,14 @@
+numpy
+opencv-python
+torch
+dilithium-py
+pytest
+
+# API service
+fastapi
+uvicorn[standard]
+python-multipart
+httpx
+
+# benchmarks
+cryptography
